@@ -1,0 +1,21 @@
+# Core Dependencies
+httpx>=0.25.0
+aiohttp>=3.9.0
+
+# Configuration
+PyYAML>=6.0
+
+# Logging
+loguru>=0.7.0
+
+# Database
+# (Using built-in sqlite3, no external dependency needed)
+
+# Optional: For better token counting
+# tiktoken>=0.5.0  # OpenAI's tokenizer
+
+# Development
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+ruff>=0.1.0
